@@ -1,0 +1,9 @@
+tut puanlar = [45, 90, 12, 78]
+ver "Sirali: " + yazi(sirala(puanlar))
+ver "Ters: " + yazi(ters_cevir(puanlar))
+ver "Ilk 2: " + yazi(parca(sirala(puanlar), 0, 2))
+
+tut ayar = {"dil": "Karat", "surum": 2, "aktif": dogru}
+json_yaz("ayar.json", ayar)
+tut okunan = json_oku("ayar.json")
+ver "JSON Dil -> " + okunan["dil"] + " v" + yazi(okunan["surum"])

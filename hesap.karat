@@ -1,0 +1,24 @@
+-- Karat v0.2 Hesap Makinesi Testi
+islev topla(x, y)
+    dondur x + y
+son
+
+islev cikar(x, y)
+    dondur x - y
+son
+
+yerel a = al("Birinci sayiyi gir: ")
+yerel b = al("Ikinci sayiyi gir: ")
+yerel secim = al("Islem (1: Topla, 2: Cikar): ")
+
+eger secim == 1 ise
+    yazdir("Sonuc: ")
+    yazdir(topla(a, b))
+degilse
+    eger secim == 2 ise
+        yazdir("Sonuc: ")
+        yazdir(cikar(a, b))
+    degilse
+        yazdir("Gecersiz secim!")
+    son
+son

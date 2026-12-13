@@ -1,0 +1,3 @@
+tut ZAR_MIN = 1
+tut ZAR_MAX = 6
+tut YAZI_TURA = ["Yazi", "Tura"]

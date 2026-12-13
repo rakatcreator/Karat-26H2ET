@@ -1,0 +1,7 @@
+tut robot = yeni_nesne({"ad": "KaratBot", "guc": 10})
+ozellik_yaz(robot, "guc", ozellik_al(robot, "guc") + 5)
+
+ver "Robot: " + ozellik_al(robot, "ad") + " | Guc: " + yazi(ozellik_al(robot, "guc"))
+ver "Kok 144: " + yazi(kok(144)) + " | 2^5: " + yazi(us(2, 5)) + " | Yuvarla: " + yazi(yuvarla(3.14159, 2))
+ver "Metin: " + degistir("merhaba dunya", "dunya", "karat")
+ver "Karat iceriyor mu: " + yazi(icinde_bul("merhaba karat", "karat"))

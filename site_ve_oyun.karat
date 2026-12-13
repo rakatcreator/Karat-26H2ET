@@ -1,0 +1,25 @@
+-- 1) Karat ile HTML web sayfası üretme
+yerel sayfa_adi = "index.html"
+yerel icerik = "<html><head><title>Karat Sitesi</title></head><body><h1>Karat ile Yapildi!</h1><p>Selam dunya.</p></body></html>"
+dosya_yaz(sayfa_adi, icerik)
+yazdir("Web sayfasi olusturuldu: " + sayfa_adi)
+
+-- 2) Mini sayi tahmin oyunu (1 ile 5 arasi, 3 hak)
+yerel hedef = rastgele(1, 5)
+yerel bildi_mi = yanlis
+
+dongu hak = 1, 3 yap
+    eger bildi_mi == yanlis ise
+        yerel tahmin = al("1-5 arasi tahmin gir: ")
+        eger tahmin == hedef ise
+            yazdir("Tebrikler, dogru bildin!")
+            bildi_mi = dogru
+        degilse
+            yazdir("Yanlis tahmin!")
+        son
+    son
+son
+
+eger bildi_mi == yanlis ise
+    yazdir("Hakkin bitti! Sayi: " + yazi(hedef))
+son

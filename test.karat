@@ -1,0 +1,12 @@
+-- Karat v0.1 ilk test
+yerel sayi = 7
+
+eger sayi >= 5 ise
+    yazdir("Sayi 5 veya daha buyuk")
+degilse
+    yazdir("Sayi 5'ten kucuk")
+son
+
+dongu i = 1, 3 yap
+    yazdir(i * 10)
+son

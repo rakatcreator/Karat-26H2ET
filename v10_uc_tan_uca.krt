@@ -1,0 +1,17 @@
+fonksiyon topla(a, b)
+    tut toplam = a + b
+    dondur toplam
+bitir
+
+tut sonuc = topla(15, 25)
+
+sinif Modul
+    tut ad = "cekirdek"
+bitir
+
+tut m = yeni Modul(surum="v10")
+m.durum = "hazir"
+
+dongu 2 yap
+    tut tur_sayaci = adim
+bitir

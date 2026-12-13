@@ -1,0 +1,30 @@
+-- Karat v2 Yeni Mimari Testi
+kalici oyun_adi = "Karat Arenasi"
+tut can = 100
+tut gecici_bonus = 25
+
+olay hasar_hesapla(mevcut_can, darbe)
+    tut yeni_can = mevcut_can - darbe
+    bak yeni_can < 0 ise
+        yeni_can = 0
+    bitir
+    dondur yeni_can
+bitir
+
+sahne giris
+    ver "Oyun: " + oyun_adi + " | Bonus: " + yazi(gecici_bonus)
+    birak gecici_bonus
+    ver "Bonus hafizada mi? " + yazi(hafizada_mi("gecici_bonus"))
+
+    don tur = 1 kadar 3 yap
+        can = hasar_hesapla(can, 35)
+        ver "Tur " + yazi(tur) + " -> Kalan can: " + yazi(can)
+    bitir
+bitir
+
+sayfa vitrin
+    ver "<html><head><title>" + oyun_adi + "</title></head><body>"
+    ver "<h1>" + oyun_adi + "</h1>"
+    ver "<p>Son kalan can: " + yazi(can) + "</p>"
+    ver "</body></html>"
+bitir

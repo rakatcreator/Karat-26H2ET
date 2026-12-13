@@ -1,0 +1,4 @@
+tut kahraman = {"ad": "Karat", "can": 100}
+ver kahraman["ad"] + " -> Can: " + yazi(kahraman["can"])
+ver "Anahtarlar: " + yazi(anahtarlar(kahraman))
+ver "Bellek: " + yazi(hafizadakiler())
